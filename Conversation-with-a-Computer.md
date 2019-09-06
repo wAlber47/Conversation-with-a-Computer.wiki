@@ -1,2 +1,0 @@
-### Assignment for CSI-160:
-Write a program that has a conversation with the user. The program must ask for strings, integers and floats as input. The program must ask for at least 4 different inputs from the user. The program must reuse at least 4 of these inputs in what it displays on the screen. The program must perform at least 2 arithmetic operations on the numbers the user inputs.  You can save this file using a naming convention that complies with PEP8 standards. Please submit your .py file in Canvas.
